@@ -29,11 +29,11 @@
   "dependencies": {
     "canvg": "^4.0.3",
     "html2canvas": "^1.4.1",
-    "jspdf": "^3.0.1"
+    "jspdf": "^4.2.1"
   },
   "devDependencies": {
     "@types/node": "^24.0.10",
     "typescript": "~5.8.3",
-    "vite": "^7.0.2"
+    "vite": "^7.3.8"
   }
 }
